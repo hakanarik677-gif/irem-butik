@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakkımızda - Hakan Butik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">HAKAN BUTİK</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="elbise.html">Elbise</a></li>
+                <li><a href="takim.html">Takım</a></li>
+                <li><a href="gomlek.html">Gömlek</a></li>
+                <li><a href="pantolon.html">Pantolon</a></li>
+                <li><a href="tesettur.html">Tesettür</a></li>
+                <li><a href="aksesuar.html">Aksesuar</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="search-toggle"><i class="fas fa-search"></i></button>
+                <a href="#" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Sepetim</h2>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Toplam:</span>
+                <span class="cart-total-value">0₺</span>
+            </div>
+            <button class="checkout-btn">Ödemeye Geç</button>
+        </div>
+    </div>
+
+    <section class="page-header">
+        <h1>HAKKIMIZDA</h1>
+    </section>
+
+    <section class="section">
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80" alt="Hakkımızda">
+            </div>
+            <div class="about-text">
+                <h2>Zarafet ve Kalitenin Adresi</h2>
+                <p>2010 yılından beri kadın giyim sektöründe hizmet veren Hakan Butik, kalite ve şıklığı uygun fiyatlarla buluşturuyor. Müşteri memnuniyetini ön planda tutan anlayışımızla, her sezon en trend parçaları koleksiyonlarımıza ekliyoruz.</p>
+                <p>Geniş ürün yelpazemiz, güvenli alışveriş deneyimi ve hızlı kargo hizmetimizle yanınızdayız. Amacımız, her kadının kendini özel hissetmesini sağlamak.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Hızlı Kargo</h3>
+                        <p>2-3 iş günü içinde teslimat</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-undo"></i>
+                        </div>
+                        <h3>Kolay İade</h3>
+                        <p>14 gün içinde iade garantisi</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Güvenli Alışveriş</h3>
+                        <p>SSL sertifikası ile koruma</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Hakan Butik</h3>
+                <p>Kaliteli ve şık kadın giyimde güvenilir adresiniz.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +90 212 123 45 67</li>
+                    <li><i class="fas fa-envelope"></i> info@hakanbutik.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Hakan Butik. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/905551234567" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <button class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

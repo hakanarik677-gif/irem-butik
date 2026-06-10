@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takım - İrem Butik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">İrem BUTİK</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="elbise.html">Elbise</a></li>
+                <li><a href="takim.html">Takım</a></li>
+                <li><a href="gomlek.html">Gömlek</a></li>
+                <li><a href="pantolon.html">Pantolon</a></li>
+                <li><a href="tesettur.html">Tesettür</a></li>
+                <li><a href="aksesuar.html">Aksesuar</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="search-toggle"><i class="fas fa-search"></i></button>
+                <a href="#" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Sepetim</h2>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Toplam:</span>
+                <span class="cart-total-value">0₺</span>
+            </div>
+            <button class="checkout-btn">Ödemeye Geç</button>
+        </div>
+    </div>
+
+    <section class="page-header">
+        <h1>TAKIM</h1>
+    </section>
+
+    <section class="section">
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1862/prod/QC_PREP/20260427/17/a3678585-c95b-330d-9afe-3c80c07587b1/1_org_zoom.jpg" alt="Takım">
+                    <span class="product-badge">Yeni</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Spor Eşofman Takımı</h3>
+                    <div class="product-price">
+                        <span class="current-price">649₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1628/prod/QC/20250122/16/496e0a33-b231-3d08-98d1-f45a1c7952d6/1_org_zoom.jpg" alt="Takım">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Klasik Takımı</h3>
+                    <div class="product-price">
+                        <span class="current-price">1.299₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1635/prod/QC/20250212/17/09acef46-2172-3926-89a1-ae06b11fa6d2/1_org_zoom.jpg" alt="Takım">
+                    <span class="product-badge sale">İndirim</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Gri Blazer Takım</h3>
+                    <div class="product-price">
+                        <span class="current-price">999₺</span>
+                        <span class="old-price">1.399₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1832/prod/QC_PREP/20260227/21/8e01c952-21b2-340f-b5db-b9379201a8d3/1_org_zoom.jpg" alt="Takım">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Siyah Pantolon Takım</h3>
+                    <div class="product-price">
+                        <span class="current-price">899₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1742/prod/QC_ENRICHMENT/20250831/12/362f2acd-6984-3e3a-9c6c-ccb939a32d08/1_org_zoom.jpg" alt="Takım">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Bol Paça Takım</h3>
+                    <div class="product-price">
+                        <span class="current-price">749₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1830/prod/QC_PREP/20260226/12/c3c36932-7a0a-3cdf-ac5c-b762a4ce624a/1_org_zoom.jpg" alt="Takım">
+                    <span class="product-badge">Yeni</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Pembe Koşu Takımı</h3>
+                    <div class="product-price">
+                        <span class="current-price">599₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1783/prod/QC_PREP/20251101/00/58d548b7-54da-3994-8d3d-80d983c0b950/1_org_zoom.jpg" alt="Takım">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Mor Yoga Takımı</h3>
+                    <div class="product-price">
+                        <span class="current-price">549₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1694/prod/QC_PREP/20250613/20/72036e2a-9f38-3f71-89a1-de8e0127522d/1_org_zoom.jpg" alt="Takım">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Polo Yakalı Takım</h3>
+                    <div class="product-price">
+                        <span class="current-price">699₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1721/prod/QC_PREP/20250802/13/fdfa7bb7-a03a-3c1c-bccd-dfd2b3636e32/1_org_zoom.jpg" alt="Takım">
+                    <span class="product-badge sale">İndirim</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ruko Maio Lacivert Desenli Takım </h3>
+                    <div class="product-price">
+                        <span class="current-price">499₺</span>
+                        <span class="old-price">699₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1549/prod/QC/20240916/17/8e2b6c26-aee5-3ccc-8a96-0307d47fbc44/1_org_zoom.jpg"" alt="Takım">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Yeşil Saten Takımı</h3>
+                    <div class="product-price">
+                        <span class="current-price">849₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1919/prod/QC_ENRICHMENT/20260608/11/e69cbf18-f4b1-3e14-acc2-77183ae50751/1_org_zoom.jpg" alt="Takım">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Krem Rengi Takım</h3>
+                    <div class="product-price">
+                        <span class="current-price">799₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1787/prod/QC_PREP/20251107/14/9ea59b30-d164-3eab-9ed9-6287f3dd5066/1_org_zoom.jpg" alt="Takım">
+                    <span class="product-badge">Yeni</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Yakalı Antrasit Takımı</h3>
+                    <div class="product-price">
+                        <span class="current-price">1.099₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>İrem Butik</h3>
+                <p>Kaliteli ve şık kadın giyimde güvenilir adresiniz.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +90 212 123 45 67</li>
+                    <li><i class="fas fa-envelope"></i> info@irembutik.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 İrem Butik. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/905551234567" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <button class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

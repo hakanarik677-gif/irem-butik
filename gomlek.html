@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gömlek - İrem Butik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">İrem BUTİK</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="elbise.html">Elbise</a></li>
+                <li><a href="takim.html">Takım</a></li>
+                <li><a href="gomlek.html">Gömlek</a></li>
+                <li><a href="pantolon.html">Pantolon</a></li>
+                <li><a href="tesettur.html">Tesettür</a></li>
+                <li><a href="aksesuar.html">Aksesuar</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="search-toggle"><i class="fas fa-search"></i></button>
+                <a href="#" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Sepetim</h2>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Toplam:</span>
+                <span class="cart-total-value">0₺</span>
+            </div>
+            <button class="checkout-btn">Ödemeye Geç</button>
+        </div>
+    </div>
+
+    <section class="page-header">
+        <h1>GÖMLEK</h1>
+    </section>
+
+    <section class="section">
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&q=80" alt="Gömlek">
+                    <span class="product-badge">Yeni</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Beyaz Noktalı Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">399₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1651/prod/QC/20250317/16/1fcb04c6-e8ac-3d63-8bf9-277be1f5ced4/1_org_zoom.jpg" alt="Gömlek">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Mavi Oxford Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">449₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1708/prod/QC_ENRICHMENT/20250708/16/811f04e5-2177-313b-8645-96eef10b3200/1_org_zoom.jpg" alt="Gömlek">
+                    <span class="product-badge sale">İndirim</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Çizgili Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">349₺</span>
+                        <span class="old-price">499₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1740/prod/QC_ENRICHMENT/20250902/17/f2983fe3-f0e7-33ce-99eb-59f47218706e/1_org_zoom.jpg" alt="Gömlek">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Saten Pembe Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">549₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1774/prod/QC_PREP/20251016/07/d9c7359e-3985-35d2-bc55-8c6e06d65324/1_org_zoom.jpg" alt="Gömlek">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Siyah İpek Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">649₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1841/prod/QC_PREP/20260318/20/e7ca6733-56d8-3cfb-b0d1-ef50a444ad1c/1_org_zoom.jpg" alt="Gömlek">
+                    <span class="product-badge">Yeni</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Keten Bej Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">499₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1861/prod/QC_PREP/20260427/16/dbcb7f3b-30e0-3b54-814a-6ae689e47f88/1_org_zoom.jpg" alt="Gömlek">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ekose Yeşil Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">429₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1836/prod/QC_ENRICHMENT/20260311/19/db697a3d-1d86-39e6-8a63-fb7d9e3e02ce/1_org_zoom.jpg" alt="Gömlek">
+                    <span class="product-badge sale">İndirim</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Poplin Gömlek Tunik </h3>
+                    <div class="product-price">
+                        <span class="current-price">399₺</span>
+                        <span class="old-price">549₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1488/product/media/images/prod/QC/20240819/14/9f72417d-22c5-37c0-94cf-e0317f5cb3bb/1_org_zoom.jpg" alt="Gömlek">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Oversize Keten Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">479₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1503/product/media/images/prod/PIM/20240826/14/1e49f38f-04c0-4b28-b7b8-5b963e86e2f5/1_org_zoom.jpg" alt="Gömlek">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Gri Regular Fit</h3>
+                    <div class="product-price">
+                        <span class="current-price">419₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1710/prod/QC_ENRICHMENT/20250716/16/83bbd082-8a05-307d-9b07-7c0e4b5e4af9/1_org_zoom.jpg" alt="Gömlek">
+                    <span class="product-badge">Yeni</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Bordo Kadife Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">599₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1431/product/media/images/prod/QC/20240720/09/a1e85e0f-669b-3782-a369-91def50aecb5/1_org_zoom.jpg" alt="Gömlek">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Turuncu Keten Gömlek</h3>
+                    <div class="product-price">
+                        <span class="current-price">529₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>İrem Butik</h3>
+                <p>Kaliteli ve şık kadın giyimde güvenilir adresiniz.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +90 212 123 45 67</li>
+                    <li><i class="fas fa-envelope"></i> info@butik.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 İrem Butik. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/905551234567" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <button class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

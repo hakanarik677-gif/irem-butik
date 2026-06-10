@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesettür - İrem Butik</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">İREM BUTİK</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="elbise.html">Elbise</a></li>
+                <li><a href="takim.html">Takım</a></li>
+                <li><a href="gomlek.html">Gömlek</a></li>
+                <li><a href="pantolon.html">Pantolon</a></li>
+                <li><a href="tesettur.html">Tesettür</a></li>
+                <li><a href="aksesuar.html">Aksesuar</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="search-toggle"><i class="fas fa-search"></i></button>
+                <a href="#" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Sepetim</h2>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Toplam:</span>
+                <span class="cart-total-value">0₺</span>
+            </div>
+            <button class="checkout-btn">Ödemeye Geç</button>
+        </div>
+    </div>
+
+    <section class="page-header">
+        <h1>TESETTÜR</h1>
+    </section>
+
+    <section class="section">
+        <div class="products-grid">
+            <!-- 1. İPEK EŞARP -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://www.ipekevi.com/pudra-benekli-orkide-tivil-ipek-esarp-0194700200200-desenli-ipekevi-27188-12-O.jpg" alt="İpek Eşarp">
+                    <span class="product-badge">Yeni</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">İpek Eşarp</h3>
+                    <div class="product-price">
+                        <span class="current-price">299₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 2. UZUN TUNİK -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1940/prod/QC_ENRICHMENT/20260608/18/e7992f4f-4c74-3613-8b31-fbd76c4a3e54/1_org_zoom.jpg" alt="Uzun Tunik">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Uzun Tunik</h3>
+                    <div class="product-price">
+                        <span class="current-price">449₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 3. ABAYA SİYAH -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1688/prod/QC_PREP/20250531/14/4f1dddfa-86de-31ae-897a-5a4d7b048ef0/1_org_zoom.jpg" alt="Abaya Siyah">
+                    <span class="product-badge sale">İndirim</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Abaya Siyah</h3>
+                    <div class="product-price">
+                        <span class="current-price">699₺</span>
+                        <span class="old-price">899₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 4. PARDÖSÜ KREM -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1917/prod/QC_PREP/20260525/03/76e1af08-0246-317c-b962-6c4a328aa550/1_org_zoom.jpg" alt="Pardösü Krem">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Pardösü Krem</h3>
+                    <div class="product-price">
+                        <span class="current-price">899₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 5. ŞAL LACİVERT -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1559/product/media/images/ty1559/prod/QC/20240919/17/2c8bcc22-29b3-35ab-91c0-8214e7119fd0/1_org_zoom.jpg" alt="Şal Lacivert">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Şal Lacivert</h3>
+                    <div class="product-price">
+                        <span class="current-price">249₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 6. FERACE BEJ -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1549/prod/QC/20240916/17/0c76bc54-3cda-3391-ab08-e8962c7f6bf6/1_org_zoom.jpg" alt="Ferace Bej">
+                    <span class="product-badge">Yeni</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ferace Bej</h3>
+                    <div class="product-price">
+                        <span class="current-price">799₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 7. BONELİ EŞARP -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1630/prod/QC/20250128/14/d2360c11-0b11-3fb3-a673-fb57bb89985b/1_org_zoom.jpg" alt="Boneli Eşarp">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Boneli Eşarp</h3>
+                    <div class="product-price">
+                        <span class="current-price">199₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 8. KAPLAMA EŞARP -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1775/prod/QC_PREP/20251018/11/5da8d00d-d23f-3209-96da-be341ae927ef/1_org_zoom.jpg" alt="Kaplama Eşarp">
+                    <span class="product-badge sale">İndirim</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Kaplama Eşarp</h3>
+                    <div class="product-price">
+                        <span class="current-price">179₺</span>
+                        <span class="old-price">249₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 9. UZUN ELBİSE GRİ -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/mnresize/620/920/ty1616/prod/QC/20241221/20/2a3b95ac-5d60-35c1-bf0f-ae206416b42c/1_org_zoom.jpg" alt="Uzun Elbise Gri">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Tesettür Bandajı</h3>
+                    <div class="product-price">
+                        <span class="current-price">649₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 10. CEKET BORDO -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1834/prod/QC_PREP/20260306/07/6702a8b7-455c-3736-b39f-fce0cb48ab7e/1_org_zoom.jpg" alt="Ceket Bordo">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Bordo Tesettür</h3>
+                    <div class="product-price">
+                        <span class="current-price">749₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 11. PANTOLON SİYAH -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1535/product/media/images/prod/QC/20240910/17/f22b47b7-36f3-340b-bc26-c530514e415d/1_org_zoom.jpg" alt="Pantolon Siyah">
+                    <span class="product-badge">Yeni</span>
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Siyah Tesettür</h3>
+                    <div class="product-price">
+                        <span class="current-price">499₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+
+            <!-- 12. HIRKA KAHVE -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.dsmcdn.com/ty1537/product/media/images/ty1537/prod/QC/20240911/18/bda72777-ff82-3912-8159-d0bb08f84d24/1_org_zoom.jpg" alt="Hırka Kahve">
+                    <button class="product-favorite"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Kahve Rengi Şal</h3>
+                    <div class="product-price">
+                        <span class="current-price">549₺</span>
+                    </div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>İrem Butik</h3>
+                <p>Kaliteli ve şık kadın giyimde güvenilir adresiniz.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +90 212 123 45 67</li>
+                    <li><i class="fas fa-envelope"></i> info@irembutik.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 İrem Butik. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/905551234567" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <button class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
